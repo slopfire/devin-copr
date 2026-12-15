@@ -1,7 +1,7 @@
 {
-  "windsurfVersion": "3.17.19",
-  "timestamp": 1797233008000,
-  "version": "5c0422a945f00bcead46826041fdc25589ba7b27",
-  "url": "https://windsurf-stable.codeiumdata.com/linux-x64/stable/5c0422a945f00bcead46826041fdc25589ba7b27-e7c1908a10dc3e13d86d64a380d391d1/Devin-linux-x64-3.17.19.tar.gz",
-  "sha256hash": "687458b3333a7cf7b6f628fe6f2d8f87e81bdfeb4753387a25120f2572df34f2"
+  "windsurfVersion": "3.17.20",
+  "timestamp": 1797240525000,
+  "version": "5f23852263c16f43cf6a33a07ba31936c70fcf78",
+  "url": "https://windsurf-stable.codeiumdata.com/linux-x64/stable/5f23852263c16f43cf6a33a07ba31936c70fcf78-ef51555fe33c4fc8a88f2d405bc4aa28/Devin-linux-x64-3.17.20.tar.gz",
+  "sha256hash": "1ae1e502b0c48c2ec01363e4b32acb1b05b045dac063081d4042e8b855389a33"
 }
